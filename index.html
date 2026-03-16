@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>赛博幻境 - Cyber Horizon</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #000;
+    }
+    #app {
+      width: 100%;
+      height: 100%;
+    }
+    canvas {
+      display: block;
+    }
+    @keyframes skillMessage {
+      0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(0.5);
+      }
+      50% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.2);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(-50%, -80%) scale(1);
+      }
+    }
+    @keyframes questComplete {
+      0% {
+        opacity: 0;
+        transform: translateX(50px);
+      }
+      20% {
+        opacity: 1;
+        transform: translateX(0);
+      }
+      80% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+        transform: translateX(30px);
+      }
+    }
+    @keyframes bossWarning {
+      0%, 100% { opacity: 0.5; }
+      50% { opacity: 1; }
+    }
+    .weapon-slot:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px #00ffff;
+    }
+    .skill-slot:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px #ff00ff;
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
